@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>TALLER 1</title>
+
+   <style>
+      body {
+         font-family: 'Times New Roman', serif;
+         margin: 0;
+         padding: 0;
+      }
+
+      .div_ppal {
+         width: 60%;
+         margin: 20px auto;
+         text-align: center;
+      }
+
+      /* Cabezote adaptable sin deformarse */
+      .cabezote {
+         width: 100%;
+         height: auto;
+         display: block;
+         margin: 0 auto;
+      }
+
+      /* Estilo unificado para las imágenes de materiales y pasos */
+      .img-contenido {
+         width: 100%;
+         max-width: 450px;
+         height: auto;
+         border-radius: 20px;
+         box-shadow: 8px 8px 12px #DEB78A;
+         display: block;
+         margin: 15px auto;
+      }
+
+      .img-pila {
+         max-width: 250px;
+      }
+
+      .img-paso {
+         max-width: 550px;
+      }
+
+      .texto-justificado {
+         font-size: 20px;
+         text-align: justify;
+         line-height: 1.5;
+      }
+
+      .caja {
+         width: 100%;
+         max-width: 795px;
+         height: 690px;
+         border: none;
+         margin: 15px auto;
+         display: block;
+      }
+
+      .centrado {
+         text-align: center;
+         margin: 20px 0;
+      }
+
+      summary {
+         cursor: pointer;
+         font-weight: bold;
+         margin: 15px 0;
+      }
+
+      /* Adaptación para celulares y pantallas pequeñas */
+      @media screen and (max-width: 600px) {
+         .div_ppal {
+            width: 92% !important;
+            margin: 10px auto;
+         }
+
+         .caja {
+            height: 450px;
+         }
+      }
+   </style>
+</head>
+
+<body>
+
+   <div class="div_ppal">
+
+      <div class="centrado">
+         <img class="cabezote" src="cabezote.jpg" alt="Cabezote del taller">
+      </div>
+
+      <h1>¡Bienvenidos!</h1>
+
+      <hr style="width: 320px; max-width: 90%; border: none; border-top: 1px solid gray;">
+
+      <p class="texto-justificado">¡Hola! Te damos la bienvenida a este espacio de aprendizaje, donde descubrirás cómo encender un LED de una manera fácil y práctica.</p>
+      <p class="texto-justificado">Aquí encontrarás una guía paso a paso para conocer los materiales que necesitas, realizar las conexiones y lograr que tu LED encienda correctamente.</p>
+      <p class="texto-justificado">La idea es que puedas seguir cada indicación, poner en práctica lo aprendido y disfrutar de esta pequeña experiencia.</p>
+      <p class="texto-justificado">¡Anímate a explorar y encender tu primer LED!</p>
+
+      <h3 style="padding: 15px; background-color: #B884BD;">¡Explora, aprende y pon en práctica tus conocimientos encendiendo tu primer LED!</h3>
+
+      <div class="centrado">
+         <audio src="audio bienvenida.mp3" controls></audio>
+         <img class="img-contenido" src="imagen 1.jpg" alt="Imagen de bienvenida">
+      </div>
+
+      <h2 style="font-size: 35px; text-align: center; background-color: #D957D9; padding: 10px;">CONTENIDOS</h2>
+
+      <!-- SECCIÓN MATERIALES -->
+      <details>
+         <summary style="font-size: 25px; text-align: justify;">Materiales</summary>
+
+         <h2 style="color: red;">Pila 9 voltios</h2>
+         <p class="texto-justificado">Una pila de 9 voltios (también llamada batería PP3 o 9V) es un acumulador o generador electroquímico portátil en forma de prisma rectangular que suministra una tensión nominal de 9 voltios de corriente continua (CC). En su parte superior tiene dos conectores a presión de distinta forma para evitar conexiones invertidas: el polo positivo (+) es un terminal circular pequeño tipo macho (asociado al cable rojo), y el polo negativo (-) es un terminal hexagonal más grande tipo hembra (asociado al cable negro).</p>
+         <div class="centrado">
+            <audio src="pila 9 voltios.mp3" controls></audio>
+            <img class="img-contenido img-pila" src="pila 9 voltios.jpg" alt="Pila de 9 voltios">
+         </div>
+
+         <h2 style="color: red;">PROTOBOARD</h2>
+         <p class="texto-justificado">Un protoboard (también llamado breadboard o placa de pruebas) es una base con orificios conectados internamente mediante laminillas metálicas, diseñada para armar y probar circuitos electrónicos de forma temporal y sin necesidad de soldar. En sus extremos laterales cuenta con dos carriles verticales llamados buses de alimentación para distribuir la energía: el polo positivo (+) está marcado con una línea roja, y el polo negativo (-) o tierra está identificado con una línea azul (o negra).</p>
+         <div class="centrado">
+            <audio src="protoboard.mp3" controls></audio>
+            <img class="img-contenido" src="protoboard.jpg" alt="Protoboard">
+         </div>
+
+         <h2 style="color: red;">RESISTENCIA</h2>
+         <p class="texto-justificado">Es la oposición que ofrece un material al paso de la corriente eléctrica. También se llama resistencia al componente electrónico diseñado para limitar dicho flujo.</p>
+         <div class="centrado">
+            <audio src="resistencia.mp3" controls></audio>
+            <img class="img-contenido" src="resistencia.jpg" alt="Resistencia">
+         </div>
+
+         <h2 style="color: red;">CABLE</h2>
+         <p class="texto-justificado">El cable conductor se utiliza para conectar los componentes del circuito eléctrico. Su función es permitir el paso de la corriente desde la pila de 9 voltios hasta el LED, haciendo posible que se encienda. Para identificar fácilmente la polaridad y evitar cortocircuitos, se utiliza un código de colores estándar: el cable rojo se conecta al polo positivo (+) que lleva la corriente, y el cable negro (o azul) se conecta al polo negativo (-) o tierra para cerrar el circuito. Los demás colores se usan para conexiones intermedias o señales entre componentes.</p>
+         <div class="centrado">
+            <audio src="cable.mp3" controls></audio>
+            <img class="img-contenido" src="cable.jpg" alt="Cables conductores">
+         </div>
+
+         <h2 style="color: red;">LED</h2>
+         <p class="texto-justificado">Un LED (diodo emisor de luz) es un componente electrónico que produce luz cuando pasa corriente eléctrica a través de él. Se utiliza en lámparas, pantallas, indicadores y diferentes circuitos electrónicos. Su principal característica es que consume poca energía y tiene una larga duración. Para nuestro proyecto, el LED será el elemento que se encenderá utilizando una pila de 9 voltios y una resistencia que limite la corriente eléctrica. Como componente polarizado, el LED tiene dos terminales con una función específica para que la corriente circule en un solo sentido: el ánodo (+) es la patilla más larga y debe conectarse hacia el polo positivo (cable rojo), mientras que el cátodo (-) es la patilla más corta —identificable también por un pequeño borde plano en el encapsulado— y se conecta hacia el polo negativo o tierra (cable negro). Si se conectan al revés, el LED no encenderá.</p>
+         <div class="centrado">
+            <audio src="led.mp3" controls></audio>
+            <img class="img-contenido" src="led.jpg" alt="Diodo LED">
+         </div>
+      </details>
+
+      <!-- SECCIÓN MONTAJE -->
+      <details>
+         <summary style="font-size: 25px; text-align: justify;">Montaje</summary>
+
+         <details>
+            <summary style="font-size: 20px; text-align: justify;">Paso a Paso</summary>
+
+            <h2 style="color: red;">PASO 1</h2>
+            <p style="font-size: 20px; font-weight: bold;">1. Prepara la alimentación desde la batería de 9V:</p>
+            <ul class="texto-justificado">
+               <li>Conecta el cable rojo (+) del broche de la batería al riel inferior marcado con + (cerca de la columna 28–30).</li>
+               <li>Conecta el cable negro (-) del broche de la batería al riel superior marcado con - (cerca de la columna 29).</li>
+            </ul>
+            <div class="centrado">
+               <audio src="Paso 1.mp3" controls></audio>
+               <img class="img-contenido img-paso" src="paso 1.png" alt="Paso 1">
+            </div>
+
+            <h2 style="color: red;">PASO 2</h2>
+            <p style="font-size: 20px; font-weight: bold;">2. Conecta el positivo al área de componentes:</p>
+            <ul class="texto-justificado">
+               <li>Toma un cable rojo y conéctalo desde el riel inferior + (columna 26) hasta el orificio a26 de la zona central inferior.</li>
+            </ul>
+            <div class="centrado">
+               <audio src="paso 2.mp3" controls></audio>
+               <img class="img-contenido img-paso" src="paso 2.png" alt="Paso 2">
+            </div>
+
+            <h2 style="color: red;">PASO 3</h2>
+            <p style="font-size: 20px; font-weight: bold;">3. Coloca la resistencia en serie:</p>
+            <ul class="texto-justificado">
+               <li>Inserta un extremo de la resistencia en b26 (compartiendo la misma fila 26 con el cable rojo que viene del positivo).</li>
+               <li>Inserta el otro extremo de la resistencia en b22.</li>
+            </ul>
+            <div class="centrado">
+               <audio src="paso 3.mp3" controls></audio>
+               <img class="img-contenido img-paso" src="paso 3.png" alt="Paso 3">
+            </div>
+
+            <h2 style="color: red;">PASO 4</h2>
+            <p style="font-size: 20px; font-weight: bold;">4. Instala el LED rojo:</p>
+            <ul class="texto-justificado">
+               <li>Coloca el LED en la zona central inferior, alineado con las filas 21 y 22.</li>
+               <li>Una patita queda en d22 (conectada eléctricamente a través de la columna 22 con el otro extremo de la resistencia en b22).</li>
+               <li>La otra patita queda en d21.</li>
+               <li>En un LED real, el ánodo (patita más larga) va hacia el lado positivo (la resistencia en este montaje) y el cátodo (patita más corta o lado plano) va hacia el negativo.</li>
+            </ul>
+            <div class="centrado">
+               <audio src="paso 4.mp3" controls></audio>
+               <img class="img-contenido img-paso" src="paso 4.png" alt="Paso 4">
+            </div>
+
+            <h2 style="color: red;">PASO 5</h2>
+            <p style="font-size: 20px; font-weight: bold;">5. Cierra el circuito hacia negativo (tierra):</p>
+            <ul class="texto-justificado">
+               <li>Toma el cable negro y conéctalo desde el orificio f21 (misma columna 21 que una de las patas del LED) hasta el riel superior - (alrededor de la columna 20).</li>
+            </ul>
+            <div class="centrado">
+               <audio src="paso 5.mp3" controls></audio>
+               <img class="img-contenido img-paso" src="paso 5.png" alt="Paso 5">
+            </div>
+         </details>
+
+         <details>
+            <summary style="font-size: 20px; text-align: justify;">Simulador</summary>
+            <p style="font-size: 18px; margin: 20px 0;">
+               <a href="https://www.tinkercad.com/things/8O2CXHztBVv/editel?returnTo=%2Fdashboard" target="_blank">
+                  PON EN PRÁCTICA LOS CONOCIMIENTOS ADQUIRIDOS ANTERIORMENTE.
+               </a>
+            </p>
+         </details>
+      </details>
+
+      <!-- SECCIÓN JUEGOS Y ACTIVIDADES -->
+      <details>
+         <summary style="font-size: 25px; text-align: justify;">Juegos y Actividades</summary>
+
+         <h2 style="color: red;">Actividad 1</h2>
+         <iframe class="caja" allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen src="https://es.educaplay.com/juego/31730600-rompecav.html"></iframe>
+
+         <h2 style="color: red;">Actividad 2</h2>
+         <iframe class="caja" allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen src="https://es.educaplay.com/juego/31730884-enciende_un_led_materiales_y_conexiones.html"></iframe>
+
+         <h2 style="color: red;">Juego</h2>
+         <iframe class="caja" allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen src="https://es.educaplay.com/juego/31730914-circuito_para_encender_un_led.html"></iframe>
+      </details>
+
+      <!-- SECCIÓN OTROS ENLACES -->
+      <details>
+         <summary style="font-size: 25px; text-align: justify;">Otros Enlaces</summary>
+
+         <iframe class="caja" allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen src="Sensores.html"></iframe>
+         <iframe class="caja" allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen src="Tabla.html"></iframe>
+         <iframe class="caja" allow="fullscreen; autoplay; allow-top-navigation-by-user-activation" allowfullscreen src="Actividades.html"></iframe>
+      </details>
+
+   </div>
+
+ 
+<p style="text-align:center; background:#D67BE3;color:#FFFFFF;font-size:15px">&copy Creado por Julieth Cercado. |<br> Muy buena práctica de diseño web</p>
+
+</body>
+
+</html>
