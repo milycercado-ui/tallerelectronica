@@ -6,86 +6,120 @@
    <meta name="viewport" content="width=device-width, initial-scale=1.0">
    <title>TALLER 1</title>
 
-   <style>
-      body {
-         font-family: 'Times New Roman', serif;
-         margin: 0;
-         padding: 0;
-      }
+  <style>
+ {
+    box-sizing: border-box;
+}
 
-      .div_ppal {
-         width: 60%;
-         margin: 20px auto;
-         text-align: center;
-      }
+body {
+    margin: 0;
+}
 
-      /* Cabezote adaptable sin deformarse */
-      .cabezote {
-         width: 100%;
-         height: auto;
-         display: block;
-         margin: 0 auto;
-      }
+.div_ppal {
+    width: 60%;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+}
 
-      /* Estilo unificado para las imágenes de materiales y pasos */
-      .img-contenido {
-         width: 100%;
-         max-width: 450px;
-         height: auto;
-         border-radius: 20px;
-         box-shadow: 8px 8px 12px #DEB78A;
-         display: block;
-         margin: 15px auto;
-      }
+.imagen {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+}
 
-      .img-pila {
-         max-width: 250px;
-      }
+@media screen and (max-width: 600px) {
+    .div_ppal {
+        width: 100%;
+    }
 
-      .img-paso {
-         max-width: 550px;
-      }
+    .imagen {
+        width: 100%;
+        height: auto;
+    }
+}
 
-      .texto-justificado {
-         font-size: 20px;
-         text-align: justify;
-         line-height: 1.5;
-      }
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
 
-      .caja {
-         width: 100%;
-         max-width: 795px;
-         height: 690px;
-         border: none;
-         margin: 15px auto;
-         display: block;
-      }
 
-      .centrado {
-         text-align: center;
-         margin: 20px 0;
-      }
+audio {
+    display: block;
+    width: 300px;
+    max-width: 100%;
+    margin: 20px auto;
+}
 
-      summary {
-         cursor: pointer;
-         font-weight: bold;
-         margin: 15px 0;
-      }
 
-      /* Adaptación para celulares y pantallas pequeñas */
-      @media screen and (max-width: 600px) {
-         .div_ppal {
-            width: 92% !important;
-            margin: 10px auto;
-         }
+body {
+    overflow-x: hidden;
+}
 
-         .caja {
-            height: 450px;
-         }
-      }
-   </style>
+
+@media screen and (max-width: 800px) {
+
+    body {
+        font-size: 16px;
+    }
+
+    .div_ppal {
+        width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    audio {
+        width: 300px;
+        max-width: 100%;
+    }
+}
+  
+img {
+    display: block !important;
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto !important;
+    float: none !important;
+}
+
+
+audio {
+    display: block !important;
+    width: 300px;
+    max-width: 100%;
+    margin: 20px auto !important;
+}
+   h1, h2, h3, h4 {
+    text-align: center !important;
+}
+   h1, h2, h3, h4 {
+    text-align: center !important;
+}
+   ul, ol {
+    padding-left: 40px;
+    margin-left: 20px;
+}
+   details {
+    margin: 20px 25px;
+}
+
+@media screen and (max-width: 600px) {
+    details {
+        margin: 15px 10px;
+    }
+}
+</style>
 </head>
-
 <body>
 
    <div class="div_ppal">
